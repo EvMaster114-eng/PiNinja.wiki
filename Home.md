@@ -49,8 +49,8 @@ Need to get in touch with the PiNinja team? Whether you have questions, feedback
 ## Resources
 Explore additional resources and useful links related to PiNinja, including documentation, GPIO pinout references, recovery instructions, and more.
 
-[GPIO Pinout Reference](https://chat.openai.com/c/GPIO-Pinout-Reference.md)
-[Recovery Instructions](https://chat.openai.com/c/Recovery-Instructions.md)
+[GPIO Pinout Reference](GPIO PINOUT REFERENCE)
+[Recovery Instructions](RECOVERY INSTRUCTIONS)
 
 ## About PiNinja
 Learn more about the creators behind the PiNinja project and the motivation behind its development.
@@ -62,7 +62,7 @@ Learn more about the creators behind the PiNinja project and the motivation behi
 ## License
 Find out more about the licensing terms and conditions for using PiNinja.
 
-[License Information](https://chat.openai.com/c/License-Information.md)
+[License Information](LICENSE INFO)
 
 ## Disclaimer
 Please read our disclaimer before using PiNinja. By using PiNinja, you agree to the terms outlined in the disclaimer.
