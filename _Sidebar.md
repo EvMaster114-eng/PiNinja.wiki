@@ -1,5 +1,5 @@
 - [Home](Home)
-- [Quick Start Guide](ADD QUICK START GUIDE)
+- [Quick Start Guide](Quick Start Guide)
 - [Installation Guide](ADD INSTALLATION GUIDE)
 - [Safe Mode](ADD SAFE MODE)
 - [USB Enable/Disable Mode](ADD USB ENABLE/DISABLE MODE)
