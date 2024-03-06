@@ -1,7 +1,7 @@
 - [Home](Home)
 - [Quick Start Guide](Quick-Start-Guide)
 - [Installation Guide](Installation-Guide)
-- [Different Modes](ADD MODES)
+- [Different Modes](Different-Modes)
 - [Changing Keyboard Layouts](ADD CHANGING KEYBOARD LAYOUTS)
 - [Customizing Payloads](ADD CUSTOMIZING PAYLOADS)
 - [Adding External Components](ADD ADDING EXTERNAL COMPONENTS)
