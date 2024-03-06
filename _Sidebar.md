@@ -10,4 +10,4 @@
 - [Project History](ADD PROJECT HISTORY)
 - [Why PiNinja?](ADD WHY PININJA)
 - [Disclaimer](ADD DISCLAIMER)
-- [Downloads](releases)
+- [Downloads](https://github.com/EvMaster114-eng/PiNinja/releases/tag/Release)
