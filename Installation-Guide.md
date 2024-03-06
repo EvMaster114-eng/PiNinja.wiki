@@ -45,7 +45,7 @@ Install and have your USB Rubber Ducky working in less than 5 minutes.
 Multiple payloads can be stored on the Pico.  
 To select a payload, ground one of these pins:
 
-- None - _patload.py_
+- None - _payload.py_
 - GP1 - _payload_1.py_
 - GP2 - _payload_2.py_
 - GP3 - _payload_3.py_
