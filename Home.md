@@ -20,10 +20,10 @@ Welcome to the PiNinja Wiki! Here, you'll find comprehensive information and res
 PiNinja is a project designed to transform your Raspberry Pi Pico into a versatile hacking device. With PiNinja, you can execute various payloads, enter safe mode, and customize keyboard layouts—all with the power of Python scripting.
 
 ## Getting Started
-If you're new to PiNinja, start by checking out our [Quick Start Guide](ADD QUICK START GUIDE). This guide will walk you through the process of setting up PiNinja and getting it up and running in just a few minutes.
+If you're new to PiNinja, start by checking out our [Quick Start Guide](Quick-Start-Guide). This guide will walk you through the process of setting up PiNinja and getting it up and running in just a few minutes.
 
 ## Installation and Setup
-For detailed instructions on installing and setting up PiNinja, head over to the [Installation Guide](ADD INSTALLATION GUIDE). Here, you'll find step-by-step instructions on downloading the necessary software, configuring your Raspberry Pi Pico, and copying files to enable various functionalities.
+For detailed instructions on installing and setting up PiNinja, head over to the [Installation Guide](Installation-Guide). Here, you'll find step-by-step instructions on downloading the necessary software, configuring your Raspberry Pi Pico, and copying files to enable various functionalities.
 
 ## Features
 Learn about the key features of PiNinja and how you can leverage them for your hacking projects. From multiple payloads to customizable keyboard layouts, explore the possibilities with PiNinja's powerful capabilities.
