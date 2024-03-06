@@ -1,4 +1,4 @@
-- [Home](#home)
+- [Home](wiki)
 - [Quick Start Guide](ADD QUICK START GUIDE)
 - [Installation Guide](ADD INSTALLATION GUIDE)
 - [Safe Mode](ADD SAFE MODE)
