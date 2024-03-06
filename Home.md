@@ -28,9 +28,8 @@ For detailed instructions on installing and setting up PiNinja, head over to the
 ## Features
 Learn about the key features of PiNinja and how you can leverage them for your hacking projects. From multiple payloads to customizable keyboard layouts, explore the possibilities with PiNinja's powerful capabilities.
 
-[Safe Mode](ADD SAFE MODE)
-[USB Enable/Disable Mode](ADD USB ENABLE/DISABLE MODE)
-[Multiple Payloads](ADD MULTIPLE PAYLOADS)
+[Different Modes](Different-Modes)
+
 [Changing Keyboard Layouts](ADD CHANGING KEYBOARD LAYOUTS)
 
 ## Advanced Customization
