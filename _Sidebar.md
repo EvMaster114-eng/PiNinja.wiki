@@ -10,4 +10,4 @@
 - [Project History](ADD PROJECT HISTORY)
 - [Why PiNinja?](ADD WHY PININJA)
 - [Disclaimer](ADD DISCLAIMER)
-- [Downloads](ADD DOWNLOAD PAGE)
+- [Downloads](releases)
